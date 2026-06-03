@@ -1,0 +1,101 @@
+/* Fondo general negro */
+body.fondopagina {
+    background-color: #000; /* negro */
+    font-family: 'Poppins', sans-serif;
+    color: #f5f5f5; /* texto claro */
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+header.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #111; /* tono más oscuro */
+    padding: 10px 20px;
+    border-bottom: 2px solid gold;
+}
+
+/* Título principal */
+#TITULOPRINCIPAL {
+    font-size: 24px;
+    color: gold;
+}
+
+/* Menú de navegación */
+nav.menu-opciones ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+nav.menu-opciones li {
+    position: relative;
+}
+
+/* Estilo general de enlaces */
+nav.menu-opciones a {
+    text-decoration: none;
+    color: #f5f5f5;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Animación dorada al pasar el cursor */
+nav.menu-opciones a:hover {
+    color: gold;
+    transform: scale(1.1);
+}
+
+/* Línea dorada animada */
+nav.menu-opciones a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: gold;
+    transition: width 0.3s ease;
+}
+
+nav.menu-opciones a:hover::after {
+    width: 100%;
+}
+
+/* Estilo especial para "Notas de la versión" */
+nav.menu-opciones li:nth-child(4) a {
+    color: #007bff; /* azul LoL */
+}
+
+nav.menu-opciones li:nth-child(4) a:hover {
+    color: #66b3ff;
+    transform: scale(1.1);
+}
+
+nav.menu-opciones li:nth-child(4) a::after {
+    background-color: #007bff;
+}
+/* Botón JUGAR AHORA */
+.boton-jugar {
+    background-color: #007bff; /* azul LoL */
+    color: #000; /* letras negras */
+    font-weight: bold;
+    font-size: 16px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.6);
+}
+
+/* Animación al pasar el cursor */
+.boton-jugar:hover {
+    background-color: #3399ff; /* azul más brillante */
+    box-shadow: 0 0 20px rgba(0, 153, 255, 1); /* brillo intenso */
+    transform: scale(1.1);
+}
